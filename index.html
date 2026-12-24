@@ -3,237 +3,215 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101820">
-<title>Kurja–Sheetaldhara Underground Mine | Mine Portal</title>
+<meta name="theme-color" content="#176b4a">
+<title>Kurja–Sheetaldhara | Underground Mine Portal</title>
 <style>
-:root{--bg:#0b1117;--panel:#121d26;--panel2:#182630;--line:#263844;--text:#e8f0f2;--muted:#91a4ad;--accent:#d6a84f;--green:#69bd91;--red:#e07b70;--blue:#72a9d4;--shadow:0 12px 30px #0005}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% -10%,#1b3440 0,transparent 34%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{max-width:1440px;margin:auto;padding:18px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 18px;background:#111c24dd;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);position:sticky;top:8px;z-index:5;backdrop-filter:blur(12px)}.brand{display:flex;align-items:center;gap:13px;min-width:0}.logo{width:48px;height:48px;border-radius:14px;background:linear-gradient(145deg,#f0c66e,#8d6427);display:grid;place-items:center;color:#172027;font-size:25px;font-weight:900}.brand h1{font-size:clamp(16px,2.5vw,22px);margin:0;letter-spacing:.3px}.brand p{margin:2px 0 0;color:var(--muted);font-size:12px;letter-spacing:1.2px}.top-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:9px 13px;border-radius:10px;font-weight:650}.btn:hover{border-color:var(--accent)}.btn.primary{background:var(--accent);color:#171c20;border-color:var(--accent)}.btn.danger{border-color:#75433e;color:#ffaaa0}.status{font-size:12px;color:var(--green);border:1px solid #315c48;padding:6px 9px;border-radius:999px}.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:18px;margin-top:18px}.sidebar{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px;height:max-content;position:sticky;top:100px}.nav-label{font-size:10px;letter-spacing:1.6px;color:#718792;padding:10px 10px 7px;font-weight:800}.nav{display:flex;flex-direction:column;gap:4px}.nav button{width:100%;text-align:left;background:transparent;color:#b8c7cd;border:0;padding:10px;border-radius:9px;display:flex;gap:11px;align-items:center}.nav button.active,.nav button:hover{background:#263844;color:#fff}.nav .ico{width:20px;text-align:center;color:var(--accent)}main{min-width:0}.welcome{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin:4px 2px 17px}.welcome h2{font-size:25px;margin:0}.welcome p{margin:4px 0 0;color:var(--muted)}.date{color:var(--muted);font-size:12px;text-align:right}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.card{background:linear-gradient(145deg,#16242e,#111b23);border:1px solid var(--line);border-radius:15px;padding:16px;min-width:0;box-shadow:0 5px 18px #0002}.metric .label{color:var(--muted);font-size:12px}.metric .value{font-size:27px;font-weight:800;margin:6px 0 1px;letter-spacing:-.5px}.metric .sub{font-size:11px;color:#78909b}.section-title{font-size:16px;margin:0 0 12px}.two{display:grid;grid-template-columns:1.15fr .85fr;gap:12px;margin-top:12px}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.bar-wrap{display:flex;flex-direction:column;gap:12px}.bar-row{display:grid;grid-template-columns:100px 1fr 65px;gap:10px;align-items:center;font-size:12px;color:var(--muted)}.bar{height:9px;background:#263640;border-radius:99px;overflow:hidden}.bar>i{display:block;height:100%;background:linear-gradient(90deg,#b98a3b,#edc76f);border-radius:99px}.empty{color:var(--muted);font-size:13px;padding:15px;border:1px dashed #40515b;border-radius:10px;text-align:center}.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.quick{padding:12px;background:#1a2a34;border:1px solid #2c414d;border-radius:11px;color:var(--text);text-align:left}.quick b{display:block;margin-bottom:3px}.quick span{font-size:11px;color:var(--muted)}.page{display:none}.page.active{display:block}.page-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:2px 0 14px}.page-head h2{margin:0;font-size:22px}.page-head p{margin:3px 0 0;color:var(--muted);font-size:13px}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px}table{width:100%;border-collapse:collapse;min-width:620px;background:#111c24}th,td{text-align:left;padding:11px 12px;border-bottom:1px solid #253640;font-size:13px}th{background:#1a2a34;color:#c2d0d5;font-size:11px;text-transform:uppercase;letter-spacing:.7px}td{color:#dce6e9}tr:last-child td{border-bottom:0}.tag{font-size:11px;padding:3px 7px;border-radius:99px;background:#263b33;color:#8fe0b0}.tag.warn{background:#443927;color:#f0c875}.tag.neutral{background:#263640;color:#a9c0cb}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:#a8bac2}.field input,.field select,.field textarea{width:100%;background:#0d171e;border:1px solid #334752;border-radius:9px;color:var(--text);padding:10px;outline:none}.field textarea{min-height:82px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent)}.form-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}.hint{font-size:12px;color:var(--muted)}.notice{border:1px solid #65512e;background:#2a2418;color:#e8ce91;padding:12px;border-radius:11px;font-size:12px;margin-bottom:13px}.footer{color:#647984;text-align:center;font-size:11px;padding:25px 0 8px}.hidden{display:none!important}.report-tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.pill{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:12px}.mobile-nav{display:none}
-@media(max-width:900px){.layout{grid-template-columns:1fr}.sidebar{position:static;overflow:auto}.nav{flex-direction:row;width:max-content}.nav button{width:auto;white-space:nowrap}.nav-label{display:none}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}.three{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.app{padding:10px}.topbar{padding:11px;align-items:flex-start}.logo{width:40px;height:40px}.brand p{font-size:9px}.top-actions{justify-content:flex-end}.top-actions .btn{font-size:11px;padding:7px}.status{display:none}.welcome{align-items:flex-start}.welcome h2{font-size:21px}.date{font-size:10px}.grid{gap:8px}.card{padding:12px}.metric .value{font-size:23px}.quick-grid{grid-template-columns:repeat(2,1fr)}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.three{grid-template-columns:1fr}}
-@media print{body{background:#fff;color:#111}.topbar,.sidebar,.top-actions,.form-actions,.report-tools,.btn{display:none!important}.layout{display:block}.card{background:#fff;color:#111;border:1px solid #aaa;box-shadow:none;break-inside:avoid}.metric .label,.metric .sub,.welcome p,.date{color:#444}.page{display:none!important}.page.active{display:block!important}table{background:#fff}th,td{color:#111;border-color:#bbb}.footer{color:#555}}
+:root{
+ --bg:#f3f6f2;--surface:#fff;--surface-soft:#f7faf7;--line:#dce6dd;
+ --ink:#20342b;--muted:#718078;--green:#176b4a;--green-dark:#104d38;
+ --lime:#dcebdc;--gold:#c58a32;--red:#b84942;--shadow:0 10px 30px rgba(28,62,43,.07)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer}
+.app{max-width:1600px;margin:auto;padding:18px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);position:sticky;top:8px;z-index:20}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.logo{width:52px;height:52px;border-radius:16px;background:linear-gradient(145deg,#176b4a,#0e4935);display:grid;place-items:center;color:white;font-weight:900;border:3px solid #e5c27f;box-shadow:0 5px 12px #176b4a24;position:relative}
+.logo span{font-size:19px;letter-spacing:-1.5px}.logo small{position:absolute;right:-7px;bottom:-7px;background:#e7c17a;color:#244a36;border:2px solid white;width:23px;height:23px;border-radius:50%;display:grid;place-items:center;font-size:12px}
+.brand h1{font-size:clamp(15px,2.2vw,21px);letter-spacing:.5px;margin:0;font-weight:850;color:#173f2d}
+.brand p{margin:3px 0 0;color:#849188;font-size:10px;font-weight:750;letter-spacing:1.45px}
+.actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.btn{border:1px solid #d7e2d9;background:#f7faf7;color:#294537;padding:9px 13px;border-radius:10px;font-weight:700;transition:.18s}
+.btn:hover{transform:translateY(-1px);border-color:#8bb69b;background:#eff7f0}
+.primary{background:var(--green);color:white;border-color:var(--green)}.primary:hover{background:var(--green-dark);color:white}
+.danger{border-color:#e7c7c4;color:var(--red);background:#fff8f7}
+.status{font-size:11px;color:#23734d;border:1px solid #cce3d2;background:#f0f8f1;padding:6px 10px;border-radius:30px;font-weight:750}
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:20px;margin-top:20px;align-items:start}
+.sidebar{background:#fff;border:1px solid var(--line);border-radius:18px;padding:13px;box-shadow:var(--shadow);height:calc(100vh - 120px);min-height:400px;overflow:auto;position:sticky;top:105px}
+.nav-label{font-size:10px;letter-spacing:1.7px;color:#9aa79e;padding:10px 11px;font-weight:900}
+.nav{display:flex;flex-direction:column;gap:4px}
+.nav button{width:100%;text-align:left;background:transparent;color:#52665a;border:0;padding:10px 11px;border-radius:10px;display:flex;gap:11px;align-items:center;font-weight:650;transition:.16s}
+.nav button.active,.nav button:hover{background:#eaf4ec;color:#145b3d}
+.ico{width:23px;height:23px;display:grid;place-items:center;color:#37805b;font-size:17px;background:#f0f6f0;border-radius:7px;flex-shrink:0}
+main{min-width:0}.page{display:none}.page.active{display:block;animation:appear .22s ease}
+@keyframes appear{from{opacity:.45;transform:translateY(5px)}to{opacity:1;transform:none}}
+.welcome,.pagehead{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;margin:2px 2px 18px}
+.welcome{background:linear-gradient(115deg,#14583e,#24784f);color:white;border-radius:20px;padding:25px 27px;min-height:142px;box-shadow:0 12px 26px #14583e20;position:relative;overflow:hidden}
+.welcome:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #ffffff20;border-radius:50%;right:7%;top:-100px;box-shadow:0 0 0 25px #ffffff09,0 0 0 55px #ffffff07}
+.welcome h2,.pagehead h2{font-size:25px;margin:0;font-weight:850;letter-spacing:-.5px}
+.welcome p,.pagehead p{margin:5px 0 0;color:#d2e5d8}
+.welcome .date{color:#e6f1e8;z-index:1}
+.pagehead{padding:8px 3px 0}.pagehead h2{color:#183e2d}.pagehead p{color:var(--muted)}
+.date{color:var(--muted);font-size:12px;text-align:right}
+.notice{border:1px solid #ead9b6;background:#fff9ec;color:#765b2c;padding:12px 15px;border-radius:12px;font-size:12px;margin-bottom:15px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:13px;margin-top:13px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:17px;min-width:0;box-shadow:var(--shadow)}
+.metric{position:relative;overflow:hidden}.metric:before{content:"";position:absolute;right:-22px;top:-22px;width:80px;height:80px;border-radius:50%;background:#edf5ed}
+.metric .label{color:#718078;font-size:12px;font-weight:700;position:relative}
+.metric .value{font-size:29px;font-weight:900;margin:8px 0 1px;color:#1b5e40;position:relative;letter-spacing:-1px}
+.metric .sub,.hint{font-size:11px;color:#87948b}
+.section-title{font-size:15px;margin:0 0 12px;font-weight:800;color:#254735}
+.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.quick{padding:14px;background:#f8fbf8;border:1px solid #e1ebe2;border-radius:12px;color:#244735;text-align:left;transition:.18s;min-height:82px}
+.quick:hover{background:#edf6ef;border-color:#a9cbb1;transform:translateY(-2px)}
+.quick b{display:block;font-size:13px;margin-bottom:5px}.quick span{font-size:11px;color:#78877d;line-height:1.4;display:block}
+.table-wrap{overflow:auto;border:1px solid #e2eae3;border-radius:12px;margin-top:12px}
+table{width:100%;border-collapse:collapse;min-width:650px;background:white}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid #edf1ed;font-size:12px;vertical-align:top}
+th{background:#f3f7f3;color:#627368;font-size:10px;text-transform:uppercase;letter-spacing:.7px;font-weight:850}
+tr:last-child td{border-bottom:0}tbody tr:hover{background:#fbfdfb}
+.tag{font-size:10px;padding:4px 8px;border-radius:20px;background:#e7f5e9;color:#27724a}.tag.warn{background:#fff2d8;color:#8a621c}
+.empty{color:#89968d;font-size:12px;padding:18px;border:1px dashed #cbd9ce;border-radius:10px;text-align:center}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}
+.field label{font-size:11px;color:#627368;font-weight:750}
+.field input,.field select,.field textarea,.search{width:100%;background:#fbfdfb;border:1px solid #d9e4da;border-radius:9px;color:#23382b;padding:10px 11px;outline:none;transition:.15s}
+.field textarea{min-height:82px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus,.search:focus{border-color:#6fa782;box-shadow:0 0 0 3px #176b4a12;background:white}
+.form-actions,.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px;align-items:center}
+.toolbar{justify-content:space-between}.toolbar-left{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.search{max-width:260px}.description{color:#5f7165;font-size:13px;margin:10px 0 3px}
+.record-actions{display:flex;gap:5px}.record-actions .btn{padding:5px 8px;font-size:11px}
+.footer{text-align:center;color:#98a49b;font-size:10px;padding:24px 0 8px}
+.hidden{display:none!important}
+.bar-wrap{display:flex;flex-direction:column;gap:11px}
+.bar-row{display:grid;grid-template-columns:95px 1fr 65px;gap:8px;align-items:center;font-size:11px;color:#718078}
+.bar{height:9px;background:#edf2ed;border-radius:30px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#2c8055,#9cc58e);border-radius:30px}
+.report-tools{display:flex;gap:8px;flex-wrap:wrap}.small{font-size:11px;color:#819087}
+.mobile-note{display:none}
+.readmore{margin:9px 0 13px;border:1px solid #e1eae2;border-radius:10px;background:#f9fcf9;padding:10px 13px}
+.readmore summary{cursor:pointer;color:#236d49;font-weight:800;font-size:12px;list-style:none;display:flex;align-items:center;gap:8px}
+.readmore summary:before{content:"＋";font-size:15px;color:#39825b}
+.readmore[open] summary:before{content:"−"}.readmore[open]{background:#f6faf6}
+@media(max-width:1050px){.layout{grid-template-columns:215px minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+ .app{padding:9px}.topbar{padding:11px 12px;border-radius:14px;position:static;align-items:flex-start}
+ .logo{width:42px;height:42px;border-radius:12px}.brand{gap:10px}.brand p{font-size:8px;letter-spacing:.8px}
+ .actions{justify-content:flex-end}.actions .btn{font-size:10px;padding:7px 8px}.status{display:none}
+ .layout{grid-template-columns:1fr;gap:11px;margin-top:11px}
+ .sidebar{height:auto;min-height:0;position:static;padding:8px;overflow:visible}
+ .nav{flex-direction:row;overflow-x:auto;scrollbar-width:thin;padding-bottom:3px}.nav button{width:auto;white-space:nowrap;padding:8px 10px;font-size:12px}
+ .nav-label{display:none}.ico{width:20px;height:20px}
+ .welcome{padding:19px;border-radius:15px;min-height:120px}.welcome h2,.pagehead h2{font-size:21px}
+ .grid{gap:8px}.two{grid-template-columns:1fr;gap:9px}.card{padding:13px;border-radius:13px}
+ .metric .value{font-size:24px}.quick-grid{grid-template-columns:repeat(2,1fr)}
+ .form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.three{grid-template-columns:1fr}
+ .search{max-width:none;width:100%}.pagehead{align-items:flex-start}.mobile-note{display:block}
+}
+@media(max-width:420px){.brand h1{font-size:13px}.brand p{font-size:7px}.actions{gap:5px}.actions .btn{font-size:9px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.welcome{display:block}.welcome .date{text-align:left;margin-top:10px}}
+@media print{
+ body{background:white;color:#111}.topbar,.sidebar,.actions,.form-actions,.toolbar,.record-actions,.footer{display:none!important}
+ .layout{display:block}.page{display:none!important}.page.active{display:block!important}
+ .card{background:white;color:#111;border:1px solid #aaa;box-shadow:none;break-inside:avoid}
+ .description,.hint,.small,.welcome p,.date{color:#444}table{background:white}th,td{color:#111;border-color:#bbb}
+}
 </style>
 </head>
 <body>
 <div class="app">
 <header class="topbar">
-  <div class="brand"><div class="logo">⛏</div><div><h1>KURJA–SHEETALDHARA</h1><p>UNDERGROUND MINE · MINE INFORMATION PORTAL</p></div></div>
-  <div class="top-actions"><span class="status">● LOCAL / OFFLINE</span><button class="btn" id="adminBtn">Admin login</button><button class="btn primary hidden" id="logoutBtn">Exit edit mode</button></div>
+ <div class="brand"><div class="logo" aria-label="Kurja Sheetaldhara mine logo"><span>KS</span><small>⛏</small></div><div><h1>KURJA–SHEETALDHARA</h1><p>UNDERGROUND MINE  |  OPERATIONS & INFORMATION PORTAL</p></div></div>
+ <div class="actions"><span class="status">● LOCAL / OFFLINE</span><button class="btn" id="loginBtn">Admin login</button><button class="btn primary hidden" id="logoutBtn">Exit edit mode</button></div>
 </header>
 <div class="layout">
-<aside class="sidebar">
-  <div class="nav-label">MINE PORTAL</div>
-  <nav class="nav" id="navigation">
-    <button class="active" data-page="overview"><span class="ico">▦</span> Overview</button>
-    <button data-page="production"><span class="ico">▥</span> Production</button>
-    <button data-page="departments"><span class="ico">▤</span> Departments</button>
-    <button data-page="geology"><span class="ico">◈</span> Seams & geology</button>
-    <button data-page="machinery"><span class="ico">⚙</span> Machinery</button>
-    <button data-page="ventilation"><span class="ico">≋</span> Ventilation & pumps</button>
-    <button data-page="methods"><span class="ico">⇢</span> Methods & sequence</button>
-    <button data-page="manpower"><span class="ico">♙</span> Manpower</button>
-    <button data-page="safety"><span class="ico">✚</span> Safety</button>
-    <button data-page="reports"><span class="ico">▧</span> Reports & backup</button>
-  </nav>
-</aside>
-<main>
-  <section class="page active" id="page-overview">
-    <div class="welcome"><div><h2>Mine Operations Overview</h2><p>Operational snapshot for Kurja–Sheetaldhara Underground Mine.</p></div><div class="date" id="today"></div></div>
-    <div class="notice">This is an offline record-keeping website. No mine-specific figures have been assumed. An administrator must enter verified information before the dashboard can display actual mine performance.</div>
-    <div class="grid">
-      <div class="card metric"><div class="label">Today's production</div><div class="value" id="mDaily">—</div><div class="sub">Tonnes · latest date</div></div>
-      <div class="card metric"><div class="label">Current month</div><div class="value" id="mMonthly">—</div><div class="sub">Tonnes · month to date</div></div>
-      <div class="card metric"><div class="label">Current year</div><div class="value" id="mYearly">—</div><div class="sub">Tonnes · year to date</div></div>
-      <div class="card metric"><div class="label">Total listed manpower</div><div class="value" id="mPeople">—</div><div class="sub">Persons · latest entry</div></div>
-    </div>
-    <div class="two">
-      <div class="card"><h3 class="section-title">Production trend · last 7 entries</h3><div id="trend" class="bar-wrap"><div class="empty">Production records will appear here after entry.</div></div></div>
-      <div class="card"><h3 class="section-title">Mine information</h3><div id="mineSummary" class="hint">Mine profile has not been completed. Admin can add details in the relevant sections.</div></div>
-    </div>
-    <div class="card" style="margin-top:12px"><h3 class="section-title">Quick access</h3><div class="quick-grid">
-      <button class="quick" data-go="production"><b>Production register</b><span>Daily / monthly / yearly output</span></button>
-      <button class="quick" data-go="machinery"><b>Machinery register</b><span>Equipment and availability</span></button>
-      <button class="quick" data-go="ventilation"><b>Ventilation & pumps</b><span>Air and water monitoring</span></button>
-      <button class="quick" data-go="manpower"><b>Manpower register</b><span>Department and shift strength</span></button>
-      <button class="quick" data-go="safety"><b>Safety register</b><span>Inspections and observations</span></button>
-      <button class="quick" data-go="reports"><b>Reports & backup</b><span>Print, export and restore data</span></button>
-    </div></div>
-  </section>
-
-  <section class="page" id="page-production">
-    <div class="page-head"><div><h2>Production register</h2><p>Record verified shift-wise and daily output.</p></div><span class="pill">Unit: tonnes</span></div>
-    <div class="grid">
-      <div class="card metric"><div class="label">Today</div><div class="value" id="pToday">—</div><div class="sub">Tonnes</div></div>
-      <div class="card metric"><div class="label">This month</div><div class="value" id="pMonth">—</div><div class="sub">Tonnes</div></div>
-      <div class="card metric"><div class="label">This year</div><div class="value" id="pYear">—</div><div class="sub">Tonnes</div></div>
-      <div class="card metric"><div class="label">Target achievement</div><div class="value" id="pAchieve">—</div><div class="sub">Based on entered targets</div></div>
-    </div>
-    <div class="card" style="margin-top:12px"><h3 class="section-title">Add production entry</h3><div class="admin-only notice">Enter actual figures from approved shift / production records. Monthly and yearly totals calculate automatically from saved daily entries.</div>
-      <form id="productionForm" class="admin-only"><div class="form-grid">
-        <div class="field"><label>Date</label><input name="date" type="date" required></div><div class="field"><label>Shift</label><select name="shift"><option>A</option><option>B</option><option>C</option><option>General</option></select></div>
-        <div class="field"><label>Production (tonnes)</label><input name="tonnes" type="number" min="0" step="0.01" required></div><div class="field"><label>Target (tonnes)</label><input name="target" type="number" min="0" step="0.01" placeholder="Optional"></div>
-        <div class="field"><label>Panel / district</label><input name="panel" placeholder="Enter panel or district"></div><div class="field"><label>Remarks</label><input name="remarks" placeholder="Optional notes"></div>
-      </div><div class="form-actions"><button class="btn primary">Save production entry</button></div></form><div id="prodReadOnly" class="hint">Read-only view. Admin login is required to add or edit entries.</div>
-    </div>
-    <div class="card" style="margin-top:12px"><h3 class="section-title">Production history</h3><div class="table-wrap"><table><thead><tr><th>Date</th><th>Shift</th><th>Panel / district</th><th>Output (t)</th><th>Target (t)</th><th>Remarks</th><th class="admin-col">Action</th></tr></thead><tbody id="productionRows"></tbody></table></div></div>
-  </section>
-
-  <section class="page" id="page-departments">
-    <div class="page-head"><div><h2>Departments</h2><p>Mine departments, responsibilities and key contacts.</p></div></div>
-    <div class="card"><h3 class="section-title">Department directory</h3><form id="departmentForm" class="admin-only"><div class="form-grid">
-      <div class="field"><label>Department name</label><input name="name" required placeholder="e.g. Mining"></div><div class="field"><label>Head / in-charge</label><input name="head" placeholder="Name / designation"></div>
-      <div class="field"><label>Contact / extension</label><input name="contact" placeholder="Optional"></div><div class="field"><label>Key responsibility</label><input name="responsibility" placeholder="Main function"></div>
-    </div><div class="form-actions"><button class="btn primary">Add department</button></div></form><div class="table-wrap"><table><thead><tr><th>Department</th><th>Head / in-charge</th><th>Contact</th><th>Responsibility</th><th class="admin-col">Action</th></tr></thead><tbody id="departmentRows"></tbody></table></div></div>
-  </section>
-
-  <section class="page" id="page-geology">
-    <div class="page-head"><div><h2>Seams & geology</h2><p>Record approved geological and mine-plan particulars.</p></div></div>
-    <div class="card"><h3 class="section-title">Seam / working details</h3><form id="seamForm" class="admin-only"><div class="form-grid">
-      <div class="field"><label>Seam name / number</label><input name="name" required></div><div class="field"><label>Seam thickness (m)</label><input name="thickness" type="number" min="0" step="0.01"></div>
-      <div class="field"><label>Depth / level (m)</label><input name="depth" type="number" step="0.01"></div><div class="field"><label>Gradient / dip</label><input name="gradient" placeholder="e.g. 1 in  X"></div>
-      <div class="field"><label>Roof / strata</label><input name="roof"></div><div class="field"><label>Floor / strata</label><input name="floor"></div>
-      <div class="field"><label>Coal grade / quality</label><input name="grade"></div><div class="field"><label>Panel / district</label><input name="panel"></div>
-      <div class="field full"><label>Geological notes</label><textarea name="notes"></textarea></div>
-    </div><div class="form-actions"><button class="btn primary">Save seam details</button></div></form><div class="table-wrap"><table><thead><tr><th>Seam</th><th>Thickness (m)</th><th>Depth / level</th><th>Gradient</th><th>Roof / floor</th><th>Grade</th><th>Panel</th><th class="admin-col">Action</th></tr></thead><tbody id="seamRows"></tbody></table></div></div>
-    <div class="card" style="margin-top:12px"><h3 class="section-title">Mine profile</h3><form id="profileForm" class="admin-only"><div class="form-grid">
-      <div class="field"><label>Mine location</label><input name="location" placeholder="Village / tehsil / district / state"></div><div class="field"><label>Mine opening year</label><input name="opening" placeholder="YYYY"></div>
-      <div class="field"><label>Mining method</label><input name="method" placeholder="As per approved plan"></div><div class="field"><label>Lease / mine area</label><input name="area"></div>
-      <div class="field full"><label>Mine overview</label><textarea name="overview" placeholder="Use verified, approved mine information"></textarea></div>
-    </div><div class="form-actions"><button class="btn primary">Save mine profile</button></div></form><div id="profileView" class="hint">No profile details entered.</div></div>
-  </section>
-
-  <section class="page" id="page-machinery">
-    <div class="page-head"><div><h2>Machinery & equipment</h2><p>Equipment inventory, location, status and maintenance.</p></div></div>
-    <div class="card"><h3 class="section-title">Equipment register</h3><form id="machineForm" class="admin-only"><div class="form-grid">
-      <div class="field"><label>Equipment / machine</label><input name="name" required placeholder="e.g. Continuous Miner"></div><div class="field"><label>Make / model</label><input name="model"></div>
-      <div class="field"><label>Machine ID</label><input name="idno"></div><div class="field"><label>Working location</label><input name="location"></div>
-      <div class="field"><label>Status</label><select name="status"><option>Operational</option><option>Standby</option><option>Under maintenance</option><option>Breakdown</option></select></div><div class="field"><label>Last maintenance date</label><input name="maintenance" type="date"></div>
-      <div class="field"><label>Operating hours</label><input name="hours" type="number" min="0" step=".1"></div><div class="field"><label>Remarks</label><input name="remarks"></div>
-    </div><div class="form-actions"><button class="btn primary">Add equipment</button></div></form><div class="table-wrap"><table><thead><tr><th>Equipment</th><th>Make / model</th><th>ID</th><th>Location</th><th>Status</th><th>Maintenance</th><th>Hours</th><th class="admin-col">Action</th></tr></thead><tbody id="machineRows"></tbody></table></div></div>
-  </section>
-
-  <section class="page" id="page-ventilation">
-    <div class="page-head"><div><h2>Ventilation & pumps</h2><p>Enter monitoring readings and pump / fan particulars.</p></div></div>
-    <div class="card"><h3 class="section-title">Ventilation / water monitoring log</h3><form id="airForm" class="admin-only"><div class="form-grid">
-      <div class="field"><label>Date & time</label><input name="date" type="datetime-local" required></div><div class="field"><label>Location / station</label><input name="location" required></div>
-      <div class="field"><label>Air quantity (m³/min)</label><input name="air" type="number" min="0" step=".01"></div><div class="field"><label>Air velocity (m/s)</label><input name="velocity" type="number" min="0" step=".01"></div>
-      <div class="field"><label>CH₄ (%)</label><input name="ch4" type="number" min="0" step=".01"></div><div class="field"><label>CO₂ (%)</label><input name="co2" type="number" min="0" step=".01"></div>
-      <div class="field"><label>O₂ (%)</label><input name="o2" type="number" min="0" step=".01"></div><div class="field"><label>Water / pump discharge</label><input name="water" placeholder="Value and unit"></div>
-      <div class="field full"><label>Remarks / instrument reference</label><textarea name="remarks"></textarea></div>
-    </div><div class="form-actions"><button class="btn primary">Save monitoring log</button></div></form><div class="notice">Safety-critical readings must be taken, interpreted and acted upon only by authorized competent persons under applicable mine rules and approved procedures. This website does not assess compliance or replace statutory instruments / records.</div><div class="table-wrap"><table><thead><tr><th>Date & time</th><th>Location</th><th>Air qty.</th><th>Velocity</th><th>CH₄</th><th>CO₂</th><th>O₂</th><th>Water / discharge</th><th class="admin-col">Action</th></tr></thead><tbody id="airRows"></tbody></table></div></div>
-    <div class="card" style="margin-top:12px"><h3 class="section-title">Fan & pump inventory</h3><form id="pumpForm" class="admin-only"><div class="form-grid">
-      <div class="field"><label>Equipment type</label><select name="type"><option>Main fan</option><option>Auxiliary fan</option><option>Main pump</option><option>Sump pump</option><option>Other</option></select></div><div class="field"><label>Equipment name / ID</label><input name="name" required></div>
-      <div class="field"><label>Capacity / rating</label><input name="capacity" placeholder="Enter rating and unit"></div><div class="field"><label>Location</label><input name="location"></div>
-      <div class="field"><label>Status</label><select name="status"><option>Operational</option><option>Standby</option><option>Under maintenance</option><option>Breakdown</option></select></div><div class="field"><label>Remarks</label><input name="remarks"></div>
-    </div><div class="form-actions"><button class="btn primary">Add fan / pump</button></div></form><div class="table-wrap"><table><thead><tr><th>Type</th><th>Name / ID</th><th>Capacity</th><th>Location</th><th>Status</th><th>Remarks</th><th class="admin-col">Action</th></tr></thead><tbody id="pumpRows"></tbody></table></div></div>
-  </section>
-
-  <section class="page" id="page-methods">
-    <div class="page-head"><div><h2>Mining methods & cutting sequence</h2><p>Document approved method statements and operational sequence.</p></div></div>
-    <div class="notice">Use only the current approved mining plan, support rules, statutory instructions and mine-specific SOPs. This section is a documentation register, not an operational instruction.</div>
-    <div class="card"><h3 class="section-title">Method / sequence register</h3><form id="methodForm" class="admin-only"><div class="form-grid">
-      <div class="field"><label>Title</label><input name="title" required placeholder="Method / sequence title"></div><div class="field"><label>Area / panel</label><input name="area"></div>
-      <div class="field"><label>Category</label><select name="category"><option>Development</option><option>Depillaring / extraction</option><option>Cutting sequence</option><option>Roof support</option><option>Transport</option><option>Other</option></select></div><div class="field"><label>Document / SOP reference</label><input name="reference"></div>
-      <div class="field full"><label>Summary / sequence notes</label><textarea name="details" required placeholder="Summarize the approved document and cite its reference."></textarea></div>
-    </div><div class="form-actions"><button class="btn primary">Save method record</button></div></form><div id="methodRows"></div></div>
-  </section>
-
-  <section class="page" id="page-manpower">
-    <div class="page-head"><div><h2>Manpower</h2><p>Department-wise and shift-wise workforce records.</p></div></div>
-    <div class="card"><h3 class="section-title">Manpower entry</h3><form id="peopleForm" class="admin-only"><div class="form-grid">
-      <div class="field"><label>Date</label><input name="date" type="date" required></div><div class="field"><label>Department</label><input name="department" required placeholder="Mining / Electrical etc."></div>
-      <div class="field"><label>Shift</label><select name="shift"><option>A</option><option>B</option><option>C</option><option>General</option></select></div><div class="field"><label>Designation / category</label><input name="designation" placeholder="Operator / Sirdar / helper etc."></div>
-      <div class="field"><label>Persons</label><input name="count" type="number" min="0" step="1" required></div><div class="field"><label>Remarks</label><input name="remarks"></div>
-    </div><div class="form-actions"><button class="btn primary">Save manpower entry</button></div></form><div class="table-wrap"><table><thead><tr><th>Date</th><th>Department</th><th>Shift</th><th>Designation</th><th>Persons</th><th>Remarks</th><th class="admin-col">Action</th></tr></thead><tbody id="peopleRows"></tbody></table></div></div>
-  </section>
-
-  <section class="page" id="page-safety">
-    <div class="page-head"><div><h2>Safety & inspections</h2><p>Track safety observations, inspections, incidents and actions.</p></div></div>
-    <div class="notice">Do not store confidential personal, medical or investigation details in an unencrypted offline file. Follow mine reporting and escalation procedures; this register is supplementary only.</div>
-    <div class="card"><h3 class="section-title">Safety observation / action log</h3><form id="safetyForm" class="admin-only"><div class="form-grid">
-      <div class="field"><label>Date</label><input name="date" type="date" required></div><div class="field"><label>Category</label><select name="category"><option>Safety observation</option><option>Inspection</option><option>Near miss</option><option>Incident reference</option><option>Toolbox talk</option><option>Training</option></select></div>
-      <div class="field"><label>Location</label><input name="location"></div><div class="field"><label>Priority</label><select name="priority"><option>Routine</option><option>Follow-up</option><option>Urgent</option></select></div>
-      <div class="field full"><label>Observation / reference</label><textarea name="observation" required></textarea></div><div class="field full"><label>Corrective action / responsible role</label><textarea name="action"></textarea></div>
-      <div class="field"><label>Status</label><select name="status"><option>Open</option><option>In progress</option><option>Closed</option></select></div><div class="field"><label>Reference number</label><input name="reference"></div>
-    </div><div class="form-actions"><button class="btn primary">Save safety record</button></div></form><div class="table-wrap"><table><thead><tr><th>Date</th><th>Category</th><th>Location</th><th>Priority</th><th>Observation</th><th>Action</th><th>Status</th><th class="admin-col">Action</th></tr></thead><tbody id="safetyRows"></tbody></table></div></div>
-  </section>
-
-  <section class="page" id="page-reports">
-    <div class="page-head"><div><h2>Reports & data backup</h2><p>Print registers and protect your offline records.</p></div></div>
-    <div class="notice"><b>Important:</b> Data is saved in this browser on this device. Clearing browser data, changing browsers or using another device may make it unavailable. Export backups regularly and keep them secure.</div>
-    <div class="card"><h3 class="section-title">Reports</h3><div class="report-tools"><button class="btn primary" onclick="window.print()">Print current page / Save as PDF</button><button class="btn" id="csvBtn">Export production CSV</button><button class="btn" id="jsonBtn">Download full backup (JSON)</button></div><p class="hint">Use your browser's Print option and select “Save as PDF” to create a printable report. For other registers, use the full JSON backup.</p></div>
-    <div class="card" style="margin-top:12px"><h3 class="section-title">Restore backup</h3><p class="hint">Restore a JSON backup previously exported from this website. This replaces the data currently stored in this browser.</p><div class="report-tools"><input type="file" id="restoreFile" accept=".json,application/json"><button class="btn danger" id="restoreBtn">Restore selected backup</button></div></div>
-    <div class="card" style="margin-top:12px"><h3 class="section-title">Local storage status</h3><p id="storageInfo" class="hint">Checking browser storage…</p><button class="btn" id="pinBtn">Change admin PIN</button></div>
-  </section>
-  <div class="footer">KURJA–SHEETALDHARA UNDERGROUND MINE · Offline information portal · Verify all entries against official mine records.</div>
-</main>
-</div>
-</div>
+<aside class="sidebar"><div class="nav-label">MINE PORTAL</div><nav class="nav" id="nav"></nav></aside>
+<main id="main">
+<section class="page active" id="page-overview">
+ <div class="welcome"><div><h2>Mine Operations Overview</h2><p>Central information dashboard for Kurja–Sheetaldhara Underground Mine.</p></div><div class="date" id="today"></div></div>
+ <div class="notice">Demonstration portal: no mine-specific figures are pre-filled. Enter verified information from authorized mine records. This website is a supplementary record system, not a statutory mine record or safety decision tool.</div>
+ <div class="grid">
+  <div class="card metric"><div class="label">Today's production</div><div class="value" id="mDaily">—</div><div class="sub">Tonnes</div></div>
+  <div class="card metric"><div class="label">This month</div><div class="value" id="mMonthly">—</div><div class="sub">Tonnes</div></div>
+  <div class="card metric"><div class="label">This year</div><div class="value" id="mYearly">—</div><div class="sub">Tonnes</div></div>
+  <div class="card metric"><div class="label">Latest manpower total</div><div class="value" id="mPeople">—</div><div class="sub">Persons in latest entry</div></div>
+ </div>
+ <div class="two">
+  <div class="card"><h3 class="section-title">Production trend · latest 7 records</h3><div id="trend" class="bar-wrap"><div class="empty">No production entries yet.</div></div></div>
+  <div class="card"><h3 class="section-title">Mine profile</h3><div id="mineSummary" class="hint">Mine profile not entered.</div></div>
+ </div>
+ <div class="card" style="margin-top:10px"><h3 class="section-title">Quick access</h3><div class="quick-grid" id="quick"></div></div>
+</section>
+<div id="generatedPages"></div>
+<section class="page" id="page-reports">
+ <div class="pagehead"><div><h2>Reports & data backup</h2><p>Export, print and restore records stored in this browser.</p></div></div>
+ <div class="notice"><b>Data warning:</b> Records are saved only in this browser on this device. Clearing browser data, changing browsers or changing devices can make records unavailable. Export backups regularly and store them securely. This offline file does not synchronize between devices.</div>
+ <div class="card"><h3 class="section-title">Export reports</h3><p class="description">Download a CSV spreadsheet for an individual register, or a complete JSON backup containing all registers and the mine profile.</p><div class="report-tools"><select id="exportType" class="search"><option value="production">Production CSV</option></select><button class="btn primary" id="csvBtn">Export selected CSV</button><button class="btn" id="jsonBtn">Download full JSON backup</button><button class="btn" id="printBtn">Print this page / Save PDF</button></div></div>
+ <div class="card" style="margin-top:10px"><h3 class="section-title">Restore backup</h3><p class="description">Choose a JSON backup previously exported from this portal. Restoring replaces all current records on this browser.</p><div class="report-tools"><input type="file" id="restoreFile" accept=".json,application/json"><button class="btn danger" id="restoreBtn">Restore selected backup</button></div></div>
+ <div class="card" style="margin-top:10px"><h3 class="section-title">Local storage & administrator</h3><p class="hint" id="storageInfo"></p><p class="small">Initial administrator PIN: <b>1234</b>. Change it after first login. This PIN is a basic local edit-mode lock only; it is not encryption or strong website security. Anyone with access to browser developer tools or the device may be able to access local data.</p><div class="report-tools"><button class="btn" id="pinBtn">Change admin PIN</button></div></div>
+</section>
+<div class="footer">KURJA–SHEETALDHARA UNDERGROUND MINE · Offline information portal · Verify all entries against official mine records.</div>
+</main></div></div>
 <script>
-const KEY='kurja_sheetaldhara_mine_portal_v1';
+'use strict';
+const KEY='kurja_sheetaldhara_mine_portal_v2';
 const DEFAULT={production:[],departments:[],seams:[],machines:[],air:[],pumps:[],methods:[],people:[],safety:[],profile:{},pin:'1234'};
-let db,admin=false;
+const modules=[
+ {id:'production',title:'Production',icon:'▥',desc:'Daily and shift-wise output register. Enter verified production, target, panel or district and remarks. Totals are calculated from saved entries.',fields:[['date','Date','date',true],['shift','Shift','select',true,['A','B','C','General']],['tonnes','Production (tonnes)','number',true],['target','Target (tonnes)','number'],['panel','Panel / district','text'],['remarks','Remarks','textarea']]},
+ {id:'departments',title:'Departments',icon:'▤',desc:'Directory of mine departments, in-charge personnel, contact or extension details and primary responsibilities. Keep contact information current and authorized.',fields:[['name','Department name','text',true],['head','Head / in-charge','text'],['contact','Contact / extension','text'],['responsibility','Key responsibility','textarea']]},
+ {id:'seams',title:'Seams & geology',icon:'◈',desc:'Approved mine-plan and geological particulars: seam identity, thickness, depth or level, gradient, roof and floor strata, grade and panel or district. Use verified survey and geology records.',fields:[['name','Seam name / number','text',true],['thickness','Seam thickness (m)','number'],['depth','Depth / level (m)','number'],['gradient','Gradient / dip','text'],['roof','Roof / strata','text'],['floor','Floor / strata','text'],['grade','Coal grade / quality','text'],['panel','Panel / district','text'],['notes','Geological notes','textarea']]},
+ {id:'machines',title:'Machinery & equipment',icon:'⚙',desc:'Equipment inventory with machine identity, make or model, working location, operating condition, last maintenance and operating hours. Update status from the responsible department’s records.',fields:[['name','Equipment / machine','text',true],['model','Make / model','text'],['idno','Machine ID','text'],['location','Working location','text'],['status','Status','select',true,['Operational','Standby','Under maintenance','Breakdown']],['maintenance','Last maintenance date','date'],['hours','Operating hours','number'],['remarks','Remarks','textarea']]},
+ {id:'air',title:'Ventilation & monitoring',icon:'≋',desc:'Monitoring log for air quantity, air velocity, gas readings, oxygen, water or pump discharge and instrument references. Readings must be measured and interpreted by authorized competent persons; this portal does not determine statutory compliance.',fields:[['date','Date & time','datetime-local',true],['location','Location / station','text',true],['air','Air quantity (m³/min)','number'],['velocity','Air velocity (m/s)','number'],['ch4','CH₄ (%)','number'],['co2','CO₂ (%)','number'],['o2','O₂ (%)','number'],['water','Water / pump discharge','text'],['remarks','Remarks / instrument reference','textarea']]},
+ {id:'pumps',title:'Fans & pumps inventory',icon:'♧',desc:'Inventory of main fans, auxiliary fans, main pumps, sump pumps and other equipment. Record rating, location, status and remarks from equipment documentation.',fields:[['type','Equipment type','select',true,['Main fan','Auxiliary fan','Main pump','Sump pump','Other']],['name','Equipment name / ID','text',true],['capacity','Capacity / rating','text'],['location','Location','text'],['status','Status','select',true,['Operational','Standby','Under maintenance','Breakdown']],['remarks','Remarks','textarea']]},
+ {id:'methods',title:'Mining methods & sequence',icon:'⇢',desc:'Documentation index for approved method statements and mine-specific SOPs. Record the category, working area, document reference and a concise summary. Do not use this register as an independent operational instruction.',fields:[['title','Title','text',true],['area','Area / panel','text'],['category','Category','select',true,['Development','Depillaring / extraction','Cutting sequence','Roof support','Transport','Other']],['reference','Document / SOP reference','text'],['details','Summary / sequence notes','textarea',true]]},
+ {id:'people',title:'Manpower',icon:'♙',desc:'Department-wise, shift-wise and designation-wise workforce strength. Each entry records a date, department, shift, category, number of persons and remarks.',fields:[['date','Date','date',true],['department','Department','text',true],['shift','Shift','select',true,['A','B','C','General']],['designation','Designation / category','text'],['count','Number of persons','number',true],['remarks','Remarks','textarea']]},
+ {id:'safety',title:'Safety & inspections',icon:'✚',desc:'Supplementary tracking of safety observations, inspections, near misses, toolbox talks, training, corrective actions, priority and closure status. Follow official reporting and escalation procedures; do not enter confidential personal or medical details.',fields:[['date','Date','date',true],['category','Category','select',true,['Safety observation','Inspection','Near miss','Incident reference','Toolbox talk','Training']],['location','Location','text'],['priority','Priority','select',true,['Routine','Follow-up','Urgent']],['observation','Observation / reference','textarea',true],['action','Corrective action / responsible role','textarea'],['status','Status','select',true,['Open','In progress','Closed']],['reference','Reference number','text']]},
+ {id:'stores',title:'Stores',icon:'▣',desc:'Mine stores inventory for materials, consumables, spare parts, receipts and issues. Record stock quantities and reorder information from the authorized stores register.',fields:[['date','Entry date','date',true],['item','Material / item name','text',true],['code','Item code / ledger reference','text'],['category','Category','select',true,['Spares','Consumables','Safety items','Electrical items','Mechanical items','Other']],['unit','Unit','text'],['received','Quantity received','number'],['issued','Quantity issued','number'],['balance','Available balance','number'],['location','Storage location / rack','text'],['remarks','Remarks','textarea']]},
+ {id:'filter-pumps',title:'Filter Pumps',icon:'♧',desc:'Dedicated filter-pump register covering equipment identification, installation location, rated capacity, operating condition, inspection and maintenance history. Use approved equipment records.',fields:[['date','Inspection / entry date','date',true],['name','Filter pump name / ID','text',true],['make','Make / model','text'],['capacity','Capacity / rating','text'],['location','Installation location','text'],['status','Operating status','select',true,['Operational','Standby','Under maintenance','Breakdown']],['pressure','Pressure / gauge reading','text'],['maintenance','Last maintenance date','date'],['remarks','Inspection / maintenance remarks','textarea']]},
+ {id:'electrical',title:'Electrical Department',icon:'ϟ',desc:'Electrical equipment and maintenance register for substations, transformers, switchgear, cables, motors and related inspections. Record verified equipment status and work references; follow isolation and permit procedures.',fields:[['date','Date','date',true],['equipment','Equipment / asset name','text',true],['assetid','Asset ID / reference','text'],['location','Location / substation','text'],['voltage','Voltage / rating','text'],['status','Status','select',true,['Operational','Standby','Under maintenance','Breakdown']],['work','Maintenance / inspection performed','textarea'],['permit','Permit / isolation reference','text'],['responsible','Responsible person / designation','text'],['remarks','Remarks','textarea']]},
+ {id:'survey',title:'Survey Department',icon:'⌖',desc:'Survey record index for date, district or panel, survey activity, plan or drawing reference, levels and remarks. Enter values only from approved survey notes and mine plans.',fields:[['date','Survey date','date',true],['area','Panel / district / location','text',true],['activity','Survey activity','select',true,['Underground survey','Level / gradient survey','Panel survey','Boundary survey','As-built survey','Other']],['reference','Plan / drawing / book reference','text'],['level','Level / RL (m)','number'],['gradient','Gradient / dip','text'],['surveyor','Surveyor / designation','text'],['details','Survey notes / observations','textarea']]},
+ {id:'lamp-room',title:'Lamp Room',icon:'◉',desc:'Lamp room issue and return register for cap lamps and other approved personal lighting equipment. Track lamp identity, employee or authorized user reference, issue and return times, and condition.',fields:[['date','Date','date',true],['lampid','Lamp number / ID','text',true],['person','Employee name / authorized ID','text',true],['designation','Designation / department','text'],['shift','Shift','select',true,['A','B','C','General']],['issued','Issue time','time'],['returned','Return time','time'],['condition','Lamp condition','select',true,['Good','Needs charging','Defective','Under repair']],['remarks','Remarks','textarea']]},
+ {id:'mtk-attendance',title:'MTK Attendance Room',icon:'▤',desc:'Attendance room register for MTK-related attendance entries. Record date, shift, department, attendance category, headcount and authorized remarks. Follow the mine’s official attendance and personnel records as the source of truth.',fields:[['date','Attendance date','date',true],['shift','Shift','select',true,['A','B','C','General']],['department','Department / section','text',true],['category','Attendance category','select',true,['Present','Absent','Leave','Training','Duty / official work','Other']],['count','Number of persons','number',true],['reference','Attendance sheet / register reference','text'],['enteredby','Entered by / designation','text'],['remarks','Remarks','textarea']]}
+];
+let db,admin=false,editingKey=null,activeModule=null;
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const today=()=>new Date().toISOString().slice(0,10);
+const today=()=>{const d=new Date();return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10)};
 const fmt=n=>Number(n||0).toLocaleString('en-IN',{maximumFractionDigits:2});
-function load(){try{const raw=localStorage.getItem(KEY);db=raw?{...structuredClone(DEFAULT),...JSON.parse(raw)}:structuredClone(DEFAULT)}catch(e){db=structuredClone(DEFAULT);alert('Stored data could not be read. A fresh empty record has been opened. If you have a backup, restore it from Reports.')} }
-function save(){localStorage.setItem(KEY,JSON.stringify(db));renderAll()}
-function id(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
-function sum(items,field='tonnes'){return items.reduce((a,x)=>a+Number(x[field]||0),0)}
-function currentRecords(arr,period){const d=today();return arr.filter(x=>period==='day'?x.date===d:period==='month'?x.date?.slice(0,7)===d.slice(0,7):x.date?.slice(0,4)===d.slice(0,4))}
-function metric(idv,value){$('#'+idv).textContent=value}
-function cell(v){return `<td>${esc(v||'—')}</td>`}
-function actionCell(type,key){return admin?`<td class="admin-col"><button class="btn danger" style="padding:5px 8px" onclick="del('${type}','${key}')">Delete</button></td>`:'<td class="admin-col">—</td>'}
-function rows(idv,html,empty='No records entered yet.'){const el=$('#'+idv);el.innerHTML=html||`<tr><td colspan="12"><div class="empty">${empty}</div></td></tr>`}
-function renderProduction(){
- const arr=[...db.production].sort((a,b)=>(b.date||'').localeCompare(a.date||''));
- rows('productionRows',arr.map(x=>`<tr>${cell(x.date)}${cell(x.shift)}${cell(x.panel)}${cell(fmt(x.tonnes))}${cell(x.target?fmt(x.target):'—')}${cell(x.remarks)}${actionCell('production',x.key)}</tr>`).join(''));
- const day=sum(currentRecords(db.production,'day')),mon=sum(currentRecords(db.production,'month')),yr=sum(currentRecords(db.production,'year'));
- metric('pToday',fmt(day));metric('pMonth',fmt(mon));metric('pYear',fmt(yr));metric('mDaily',fmt(day));metric('mMonthly',fmt(mon));metric('mYearly',fmt(yr));
- const targets=currentRecords(db.production,'month').reduce((a,x)=>a+Number(x.target||0),0);
- metric('pAchieve',targets?Math.round(mon/targets*100)+'%':'—');
- const last=arr.slice(0,7).reverse(),max=Math.max(1,...last.map(x=>Number(x.tonnes||0)));
- $('#trend').innerHTML=last.length?last.map(x=>`<div class="bar-row"><span>${esc(x.date)}</span><div class="bar"><i style="width:${Math.max(0,Number(x.tonnes||0)/max*100)}%"></i></div><b>${fmt(x.tonnes)} t</b></div>`).join(''):'<div class="empty">Production records will appear here after entry.</div>';
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+function load(){try{const raw=localStorage.getItem(KEY);if(raw){const parsed=JSON.parse(raw);db={...structuredClone(DEFAULT),...parsed};for(const k of Object.keys(DEFAULT))if(Array.isArray(DEFAULT[k])&&!Array.isArray(db[k]))db[k]=[];}else db=structuredClone(DEFAULT)}catch(e){db=structuredClone(DEFAULT);alert('Saved data could not be read. A fresh empty database has been opened. Restore a valid JSON backup if available.')}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(db));renderAll();return true}catch(e){alert('Could not save. Browser storage may be full or unavailable. Export a backup and check browser storage settings.');return false}}
+function fieldHTML(f){const [name,label,type,required,opts]=f;let control='';if(type==='select')control=`<select name="${name}" ${required?'required':''}>${opts.map(o=>`<option>${esc(o)}</option>`).join('')}</select>`;else if(type==='textarea')control=`<textarea name="${name}" ${required?'required':''}></textarea>`;else control=`<input name="${name}" type="${type}" ${required?'required':''} ${type==='number'?'min="0" step="any"':''}>`;return `<div class="field ${type==='textarea'?'full':''}"><label>${esc(label)}${required?' *':''}</label>${control}</div>`}
+function buildPages(){
+ $('#nav').innerHTML=[{id:'overview',title:'Overview',icon:'▦'},...modules,{id:'reports',title:'Reports & backup',icon:'▧'}].map(x=>`<button data-page="${x.id}" class="${x.id==='overview'?'active':''}"><span class="ico">${x.icon}</span>${esc(x.title)}</button>`).join('');
+ $('#quick').innerHTML=modules.slice(0,6).map(x=>`<button class="quick" data-go="${x.id}"><b>${x.title}</b><span>${x.desc.split('.')[0]}.</span></button>`).join('');
+ $('#generatedPages').innerHTML=modules.map(m=>`<section class="page" id="page-${m.id}">
+ <div class="pagehead"><div><h2>${m.title}</h2><p>${m.desc.split('.')[0]}.</p></div></div>
+ <div class="card"><h3 class="section-title">${m.title} entry form</h3><details class="readmore"><summary>Read more about this section</summary><p class="description">${m.desc}</p></details>
+ <div class="notice admin-only">Administrator edit mode: enter information only from verified and authorized mine records. Fields marked * are required.</div>
+ <form id="form-${m.id}" class="admin-only"><div class="form-grid">${m.fields.map(fieldHTML).join('')}</div><div class="form-actions"><button class="btn primary" type="submit" id="save-${m.id}">Save ${m.title} entry</button><button class="btn" type="button" data-cancel="${m.id}">Clear form</button></div></form>
+ <p class="hint read-only">Read-only view. Administrator login is required to add, edit or delete records.</p></div>
+ <div class="card" style="margin-top:10px"><div class="toolbar"><div><h3 class="section-title" style="margin:0">Saved ${m.title} records</h3><span class="small" id="count-${m.id}">0 records</span></div><div class="toolbar-left"><input class="search" id="search-${m.id}" placeholder="Search records…"><button class="btn" data-export="${m.id}">Export CSV</button></div></div><div class="table-wrap"><table><thead id="head-${m.id}"></thead><tbody id="rows-${m.id}"></tbody></table></div></div>
+ </section>`).join('');
+ $('#exportType').innerHTML=modules.map(m=>`<option value="${m.id}">${m.title} CSV</option>`).join('');
+ modules.forEach(m=>{$('#form-'+m.id).addEventListener('submit',e=>submitRecord(e,m));$('#search-'+m.id).addEventListener('input',()=>renderModule(m));});
 }
-function renderTable(type,idv,arr,cols){rows(idv,arr.map(x=>`<tr>${cols.map(c=>cell(c==='roofFloor'?[x.roof,x.floor].filter(Boolean).join(' / '):c==='status'?`<span class="tag ${x.status==='Breakdown'?'warn':''}">${esc(x.status)}</span>`:x[c])).join('')}${actionCell(type,x.key)}</tr>`).join(''))}
-function renderAll(){
- document.body.classList.toggle('editing',admin);
- document.querySelectorAll('.admin-only').forEach(e=>e.classList.toggle('hidden',!admin));
- $('#adminBtn').classList.toggle('hidden',admin);$('#logoutBtn').classList.toggle('hidden',!admin);
- $('#prodReadOnly').classList.toggle('hidden',admin);
- document.querySelectorAll('.admin-col').forEach(e=>e.style.display=admin?'table-cell':'none');
- renderProduction();
- renderTable('department','departmentRows',db.departments,['name','head','contact','responsibility']);
- renderTable('seam','seamRows',db.seams,['name','thickness','depth','gradient','roofFloor','grade','panel']);
- renderTable('machine','machineRows',db.machines,['name','model','idno','location','status','maintenance','hours']);
- renderTable('air','airRows',db.air,['date','location','air','velocity','ch4','co2','o2','water']);
- renderTable('pump','pumpRows',db.pumps,['type','name','capacity','location','status','remarks']);
- renderTable('people','peopleRows',db.people,['date','department','shift','designation','count','remarks']);
- renderTable('safety','safetyRows',db.safety,['date','category','location','priority','observation','action','status']);
- $('#methodRows').innerHTML=db.methods.length?db.methods.map(x=>`<div class="card" style="margin:10px 0"><div style="display:flex;justify-content:space-between;gap:8px"><b>${esc(x.title)}</b>${admin?`<button class="btn danger" onclick="del('method','${x.key}')">Delete</button>`:''}</div><p class="hint">${esc(x.category)} · ${esc(x.area)} · Ref: ${esc(x.reference||'—')}</p><div>${esc(x.details)}</div></div>`).join(''):'<div class="empty">No method records entered yet.</div>';
- metric('mPeople',db.people.length?fmt(db.people[db.people.length-1].count)+'':'—');
- const p=db.profile||{};$('#mineSummary').innerHTML=Object.values(p).some(Boolean)?`<b>${esc(p.location||'Location not entered')}</b><p>${esc(p.overview||'No overview entered.')}</p><p>Opening: ${esc(p.opening||'—')} · Method: ${esc(p.method||'—')}</p>`:'Mine profile has not been completed. Admin can add details in the Seams & geology section.';
- $('#profileView').innerHTML=Object.values(p).some(Boolean)?`<b>Location:</b> ${esc(p.location||'—')} &nbsp; <b>Opening:</b> ${esc(p.opening||'—')}<p><b>Method:</b> ${esc(p.method||'—')} · <b>Area:</b> ${esc(p.area||'—')}</p><p>${esc(p.overview||'')}</p>`:'No profile details entered.';
- $('#storageInfo').textContent=`Saved locally in this browser. Records: ${Object.entries(db).filter(([k,v])=>Array.isArray(v)).map(([k,v])=>k+': '+v.length).join(' · ')}.`;
+function go(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));const page=$('#page-'+id);if(page)page.classList.add('active');document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});activeModule=id}
+function submitRecord(e,m){e.preventDefault();if(!admin){alert('Administrator login required.');return}const obj=Object.fromEntries(new FormData(e.target).entries());obj.key=editingKey||uid();if(editingKey){const idx=db[m.id].findIndex(x=>x.key===editingKey);if(idx<0){alert('Record not found.');return}db[m.id][idx]=obj}else db[m.id].push(obj);if(save()){e.target.reset();editingKey=null;$('#save-'+m.id).textContent='Save '+m.title+' entry';const date=e.target.querySelector('input[type=date]');if(date)date.value=today();}}
+function editRecord(moduleId,key){if(!admin)return;const m=modules.find(x=>x.id===moduleId),record=db[moduleId].find(x=>x.key===key);if(!m||!record)return;editingKey=key;const form=$('#form-'+moduleId);m.fields.forEach(([name])=>{const el=form.elements[name];if(el)el.value=record[name]??''});$('#save-'+moduleId).textContent='Update '+m.title+' entry';go(moduleId);form.scrollIntoView({behavior:'smooth',block:'center'});}
+function deleteRecord(moduleId,key){if(!admin)return;if(!confirm('Delete this record permanently from this browser? Continue only if you have checked your backup.'))return;db[moduleId]=db[moduleId].filter(x=>x.key!==key);if(editingKey===key)editingKey=null;save()}
+function renderModule(m){const query=($('#search-'+m.id)?.value||'').toLowerCase();const fields=m.fields;$('#head-'+m.id).innerHTML='<tr>'+fields.map(f=>`<th>${esc(f[1])}</th>`).join('')+(admin?'<th>Actions</th>':'')+'</tr>';let records=[...db[m.id]].filter(x=>fields.some(f=>String(x[f[0]]??'').toLowerCase().includes(query)));records.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));$('#count-'+m.id).textContent=`${records.length} record${records.length===1?'':'s'}`;$('#rows-'+m.id).innerHTML=records.length?records.map(x=>'<tr>'+fields.map(f=>`<td>${esc(x[f[0]]||'—')}</td>`).join('')+(admin?`<td><div class="record-actions"><button class="btn" onclick="editRecord('${m.id}','${x.key}')">Edit</button><button class="btn danger" onclick="deleteRecord('${m.id}','${x.key}')">Delete</button></div></td>`:'')+'</tr>').join(''):`<tr><td colspan="${fields.length+(admin?1:0)}"><div class="empty">${query?'No matching records.':'No records entered yet.'}</div></td></tr>`}
+function current(arr,period){const d=today();return arr.filter(x=>period==='day'?x.date===d:period==='month'?String(x.date||'').slice(0,7)===d.slice(0,7):String(x.date||'').slice(0,4)===d.slice(0,4))}
+function renderOverview(){const p=db.production;const d=fmt(current(p,'day').reduce((a,x)=>a+Number(x.tonnes||0),0)),mo=fmt(current(p,'month').reduce((a,x)=>a+Number(x.tonnes||0),0)),yr=fmt(current(p,'year').reduce((a,x)=>a+Number(x.tonnes||0),0));$('#mDaily').textContent=d;$('#mMonthly').textContent=mo;$('#mYearly').textContent=yr;const latest=[...db.people].sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')))[0];$('#mPeople').textContent=latest?fmt(latest.count):'—';const last=[...p].sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).slice(0,7).reverse(),max=Math.max(1,...last.map(x=>Number(x.tonnes||0)));$('#trend').innerHTML=last.length?last.map(x=>`<div class="bar-row"><span>${esc(x.date||'')}</span><div class="bar"><i style="width:${Math.max(0,Number(x.tonnes||0)/max*100)}%"></i></div><b>${fmt(x.tonnes)} t</b></div>`).join(''):'<div class="empty">Production records will appear here after entry.</div>';const pr=db.profile||{};$('#mineSummary').innerHTML=Object.values(pr).some(Boolean)?`<b>${esc(pr.location||'Location not entered')}</b><p>${esc(pr.overview||'No overview entered.')}</p><p>Opening year: ${esc(pr.opening||'—')} · Method: ${esc(pr.method||'—')} · Area: ${esc(pr.area||'—')}</p>`:'Mine profile is not entered yet. Add verified profile details in the Mine profile section below.'}
+function renderAll(){document.querySelectorAll('.admin-only').forEach(x=>x.classList.toggle('hidden',!admin));document.querySelectorAll('.read-only').forEach(x=>x.classList.toggle('hidden',admin));$('#loginBtn').classList.toggle('hidden',admin);$('#logoutBtn').classList.toggle('hidden',!admin);modules.forEach(renderModule);renderOverview();$('#storageInfo').textContent='Records stored locally: '+modules.map(m=>m.title+': '+db[m.id].length).join(' · ')+'. Profile details: '+Object.keys(db.profile||{}).length+' fields.';}
+function download(name,content,type){const blob=new Blob([content],{type}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+function exportCSV(id){const m=modules.find(x=>x.id===id);if(!m)return;const fields=m.fields.map(f=>f[0]),csv=[fields.join(','),...db[id].map(r=>fields.map(k=>'"'+String(r[k]??'').replace(/"/g,'""')+'"').join(','))].join('\r\n');download('kurja-'+id+'-'+today()+'.csv','\uFEFF'+csv,'text/csv;charset=utf-8')}
+function bindEvents(){
+ $('#nav').addEventListener('click',e=>{const b=e.target.closest('[data-page]');if(b)go(b.dataset.page)});$('#quick').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
+ $('#generatedPages').addEventListener('click',e=>{const ex=e.target.closest('[data-export]'),cl=e.target.closest('[data-cancel]');if(ex)exportCSV(ex.dataset.export);if(cl){const m=modules.find(x=>x.id===cl.dataset.cancel);$('#form-'+m.id).reset();editingKey=null;$('#save-'+m.id).textContent='Save '+m.title+' entry'}});
+ $('#loginBtn').onclick=()=>{const pin=prompt('Enter administrator PIN:');if(pin===null)return;if(pin===db.pin){admin=true;renderAll();alert('Edit mode enabled on this device.')}else alert('Incorrect PIN.')};
+ $('#logoutBtn').onclick=()=>{admin=false;editingKey=null;renderAll();alert('Read-only mode enabled.')};
+ $('#pinBtn').onclick=()=>{if(!admin){alert('Log in as administrator first.');return}const old=prompt('Enter current PIN:');if(old!==db.pin){alert('Current PIN is incorrect.');return}const next=prompt('Enter a new PIN (at least 4 characters):');if(!next||next.length<4){alert('PIN must contain at least 4 characters.');return}db.pin=next;save();alert('PIN changed. Keep it secure.')};
+ $('#jsonBtn').onclick=()=>download('kurja-sheetaldhara-backup-'+today()+'.json',JSON.stringify(db,null,2),'application/json');
+ $('#csvBtn').onclick=()=>exportCSV($('#exportType').value);$('#printBtn').onclick=()=>window.print();
+ $('#restoreBtn').onclick=()=>{if(!admin){alert('Administrator login required.');return}const file=$('#restoreFile').files[0];if(!file){alert('Choose a JSON backup first.');return}if(!confirm('Restore will replace all records currently stored in this browser. Continue?'))return;const reader=new FileReader();reader.onload=()=>{try{const parsed=JSON.parse(reader.result);for(const m of modules)if(!Array.isArray(parsed[m.id]))throw Error('Backup is missing or has invalid register: '+m.title);if(!parsed.profile||typeof parsed.profile!=='object')parsed.profile={};if(typeof parsed.pin!=='string')parsed.pin=db.pin;db={...structuredClone(DEFAULT),...parsed};save();alert('Backup restored successfully.');$('#restoreFile').value=''}catch(err){alert('Restore failed: '+err.message)}};reader.readAsText(file)};
 }
-function del(type,key){if(!admin)return;if(!confirm('Delete this record? This cannot be undone unless you have a backup.'))return;const map={production:'production',department:'departments',seam:'seams',machine:'machines',air:'air',pump:'pumps',method:'methods',people:'people',safety:'safety'};db[map[type]]=db[map[type]].filter(x=>x.key!==key);save()}
-function data(form){return Object.fromEntries(new FormData(form).entries())}
-function bind(formId,collection,required){$('#'+formId).addEventListener('submit',e=>{e.preventDefault();if(!admin)return;const obj=data(e.target);obj.key=id();db[collection].push(obj);save();e.target.reset();const date=e.target.querySelector('[type=date]');if(date)date.value=today()})}
-bind('productionForm','production');bind('departmentForm','departments');bind('seamForm','seams');bind('machineForm','machines');bind('airForm','air');bind('pumpForm','pumps');bind('methodForm','methods');bind('peopleForm','people');bind('safetyForm','safety');
-$('#profileForm').addEventListener('submit',e=>{e.preventDefault();if(!admin)return;db.profile=data(e.target);save();alert('Mine profile saved.')});
-function go(page){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$('#page-'+page).classList.add('active');document.querySelectorAll('#navigation button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));window.scrollTo({top:0,behavior:'smooth'})}
-$('#navigation').addEventListener('click',e=>{const b=e.target.closest('[data-page]');if(b)go(b.dataset.page)});
-document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
-$('#adminBtn').onclick=()=>{const pin=prompt('Enter administrator PIN:');if(pin===null)return;if(pin===db.pin){admin=true;renderAll();alert('Edit mode enabled on this device.')}else alert('Incorrect PIN.')};
-$('#logoutBtn').onclick=()=>{admin=false;renderAll()};
-$('#pinBtn').onclick=()=>{if(!admin){alert('Log in as administrator first.');return}const old=prompt('Enter current PIN:');if(old!==db.pin){alert('Current PIN is incorrect.');return}const next=prompt('Enter new PIN (at least 4 characters):');if(!next||next.length<4){alert('PIN must contain at least 4 characters.');return}db.pin=next;save();alert('PIN changed.')};
-function download(name,content,type){const blob=new Blob([content],{type}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();URL.revokeObjectURL(url)}
-$('#jsonBtn').onclick=()=>download('kurja-sheetaldhara-backup-'+today()+'.json',JSON.stringify(db,null,2),'application/json');
-$('#csvBtn').onclick=()=>{const cols=['date','shift','panel','tonnes','target','remarks'];const csv=[cols.join(','),...db.production.map(x=>cols.map(k=>'"'+String(x[k]??'').replace(/"/g,'""')+'"').join(','))].join('\r\n');download('kurja-production-'+today()+'.csv',csv,'text/csv;charset=utf-8')};
-$('#restoreBtn').onclick=()=>{if(!admin){alert('Administrator login required.');return}const f=$('#restoreFile').files[0];if(!f){alert('Choose a backup JSON file first.');return}if(!confirm('Restore will replace all current local records. Continue?'))return;const r=new FileReader();r.onload=()=>{try{const parsed=JSON.parse(r.result);for(const k of Object.keys(DEFAULT)){if(!(k in parsed))throw Error('Backup missing '+k)}db={...structuredClone(DEFAULT),...parsed};save();alert('Backup restored.')}catch(e){alert('Could not restore: '+e.message)}};r.readAsText(f)};
-$('#today').textContent=new Date().toLocaleDateString('en-IN',{weekday:'short',day:'2-digit',month:'short',year:'numeric'});
-['productionForm','peopleForm'].forEach(idv=>{const el=$('#'+idv).querySelector('[type=date]');if(el)el.value=today()});
-load();renderAll();
+function addProfilePage(){const section=document.createElement('section');section.className='page';section.id='page-profile';section.innerHTML=`<div class="pagehead"><div><h2>Mine profile</h2><p>General particulars of the mine.</p></div></div><div class="card"><p class="description">Enter only verified mine particulars from approved records. This profile is displayed on the overview dashboard.</p><form id="profileForm" class="admin-only"><div class="form-grid"><div class="field"><label>Mine location</label><input name="location" placeholder="Village / tehsil / district / state"></div><div class="field"><label>Opening year</label><input name="opening" placeholder="YYYY"></div><div class="field"><label>Mining method</label><input name="method" placeholder="As per approved mine plan"></div><div class="field"><label>Lease / mine area</label><input name="area"></div><div class="field full"><label>Mine overview</label><textarea name="overview" placeholder="Short verified description of the mine"></textarea></div></div><div class="form-actions"><button class="btn primary">Save mine profile</button></div></form><p class="hint read-only">Read-only view. Administrator login is required to update the mine profile.</p><div id="profileDisplay" class="hint"></div></div>`;$('#generatedPages').appendChild(section);const nav=document.createElement('button');nav.dataset.page='profile';nav.innerHTML='<span class="ico">⌂</span>Mine profile';$('#nav').insertBefore(nav,$('#nav').lastElementChild);$('#quick').insertAdjacentHTML('beforeend','<button class="quick" data-go="profile"><b>Mine profile</b><span>General mine particulars</span></button>');$('#profileForm').addEventListener('submit',e=>{e.preventDefault();if(!admin)return;db.profile=Object.fromEntries(new FormData(e.target).entries());save();alert('Mine profile saved.')});}
+function renderProfile(){const p=db.profile||{},form=$('#profileForm');if(form)Object.keys(p).forEach(k=>{if(form.elements[k])form.elements[k].value=p[k]});$('#profileDisplay').innerHTML=Object.values(p).some(Boolean)?`<b>Location:</b> ${esc(p.location||'—')} · <b>Opening:</b> ${esc(p.opening||'—')}<p><b>Method:</b> ${esc(p.method||'—')} · <b>Area:</b> ${esc(p.area||'—')}</p><p>${esc(p.overview||'')}</p>`:'No mine profile entered.'}
+const originalRenderAll=renderAll;renderAll=function(){originalRenderAll();renderProfile()};
+buildPages();addProfilePage();bindEvents();load();$('#today').textContent=new Date().toLocaleDateString('en-IN',{weekday:'long',day:'2-digit',month:'short',year:'numeric'});renderAll();modules.forEach(m=>{const date=$('#form-'+m.id).querySelector('input[type=date]');if(date)date.value=today()});
 </script>
-</body>
-</html>
+</body></html>
